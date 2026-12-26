@@ -345,6 +345,17 @@ const NAVITEMS = [
 
 const EXPERIENCE = [
   {
+    date: "August 2026 - Present",
+    title: "Associate Technical Consultant",
+    company: "Oracle",
+    type: "Full-time",
+    description: [
+      "Build and tune data integration flows using Oracle SQL and PL/SQL (incremental MERGE loads, ORA- error fixes), moving core banking data to reporting systems across DEV, UAT and production.",
+      "Developed Java and SQL-based backend functionalities, improving transaction reliability and supporting high-volume banking workflows.",
+      "Managed system testing, real-time issue resolution and technical documentation while collaborating with cross-functional teams to ensure regulatory compliance.",
+    ],
+  },
+  {
     date: "January 2026 - May 2026",
     title: "Full Stack Intern",
     company: "Medisage",
